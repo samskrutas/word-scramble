@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Scramble Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Word Scramble</h1>
+        
+        <!-- Scrambled word text box display -->
+        <div class="scrambled-word" id="scrambled-word">W R O D</div>
+        
+        <div class="hint-box">
+            💡 Hint: <span id="hint-text">A meaningful text element</span>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="user-guess" placeholder="Enter the correct word" autocomplete="off">
+        </div>
+
+        <div id="msg-display">Try to guess the word!</div>
+
+        <div class="buttons">
+            <button id="check-btn" onclick="checkWord()">Check Word</button>
+            <button id="refresh-btn" onclick="initGame()">Refresh Word</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
